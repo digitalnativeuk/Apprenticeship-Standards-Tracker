@@ -1,5 +1,33 @@
 [
   {
+    "run": "2026-12-08T01:49",
+    "reference": "ST1421",
+    "name": "Recruiter",
+    "text": "Now in revision: new version starts 25 Mar 2027 (Occupational standard and assessment plan revised)",
+    "effective": "25/03/2027"
+  },
+  {
+    "run": "2026-12-08T01:49",
+    "reference": "ST1421",
+    "name": "Recruiter",
+    "text": "Version 1.0: last start date set to 24 Mar 2027",
+    "effective": "24/03/2027"
+  },
+  {
+    "run": "2026-12-08T01:49",
+    "reference": "ST0071",
+    "name": "Customer Service Specialist",
+    "text": "New version announced: start date not yet set (Occupational standard and assessment plan revised)",
+    "effective": null
+  },
+  {
+    "run": "2026-12-08T01:49",
+    "reference": "ST0072",
+    "name": "Customer service practitioner",
+    "text": "New version announced: start date not yet set (Occupational standard and assessment plan revised)",
+    "effective": null
+  },
+  {
     "run": "2026-11-02T14:04",
     "reference": "ST0135",
     "name": "Early years educator",

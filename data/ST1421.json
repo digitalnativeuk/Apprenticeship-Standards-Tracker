@@ -1,8 +1,8 @@
 {
   "url": "https://skillsengland.education.gov.uk/apprenticeships/st1421",
   "title": "Recruiter",
-  "notice_text": "",
-  "notice_hash": null,
+  "notice_text": "This apprenticeship is in revision\nA revised version of the assessment plan is approved by Skills England under the 2025/2026 apprenticeship assessment reforms and is available for information only. On 25 March 2027, it will replace the current version for new starts, allowing providers and employers to begin working with assessment organisations to deliver the assessment. Until then, the current end-point assessment remains in place. Further details of this and other apprenticeships in revision are available in the revisions and adjustments status report .",
+  "notice_hash": "d40c2b2d79c8e50d52383d7fbb0b00a74f34095e8d715a6a0ef280927d4ee602",
   "version_log": [
     [
       "Version",
@@ -11,10 +11,16 @@
       "Latest start date"
     ],
     [
+      "Revised version awaiting implementation",
+      "Occupational standard and assessment plan revised",
+      "25/03/2027",
+      "Not set"
+    ],
+    [
       "1.0",
       "Approved for delivery",
       "20/08/2024",
-      "Not set"
+      "24/03/2027"
     ]
   ],
   "lars_code": "780",

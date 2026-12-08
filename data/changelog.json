@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-08T01:49+00:00",
+    "reference": "ST1421",
+    "name": "Recruiter",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail.",
+      "Version log entry added/changed: 1.0 | Approved for delivery | 20/08/2024 | 24/03/2027",
+      "Version log entry added/changed: Revised version awaiting implementation | Occupational standard and assessment plan revised | 25/03/2027 | Not set"
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T01:49+00:00",
+    "reference": "ST0071",
+    "name": "Customer Service Specialist",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail.",
+      "Version log entry added/changed: Revised version awaiting implementation | Occupational standard and assessment plan revised. | Not set | Not set"
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T01:49+00:00",
+    "reference": "ST0072",
+    "name": "Customer service practitioner",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail.",
+      "Version log entry added/changed: Revised version awaiting implementation | Occupational standard and assessment plan revised. | Not set | Not set"
+    ]
+  },
+  {
     "timestamp": "2026-11-02T14:04+00:00",
     "reference": "ST0135",
     "name": "Early years educator",
