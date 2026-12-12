@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-12T14:39+00:00",
+    "reference": "ST0239",
+    "name": "HR Support",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail."
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T14:39+00:00",
+    "reference": "ST0071",
+    "name": "Customer Service Specialist",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail."
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T14:39+00:00",
+    "reference": "ST0072",
+    "name": "Customer service practitioner",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail."
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T14:39+00:00",
+    "reference": "ST0270",
+    "name": "Roofer",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail."
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T14:39+00:00",
+    "reference": "ST0070",
+    "name": "Business administration",
+    "changes": [
+      "Status/notice text changed on the page (banner, revision note, date, or guidance wording) -- check the standard's page for detail."
+    ]
+  },
+  {
     "timestamp": "2026-12-08T01:49+00:00",
     "reference": "ST1421",
     "name": "Recruiter",
