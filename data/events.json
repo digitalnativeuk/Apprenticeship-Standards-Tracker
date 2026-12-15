@@ -1,5 +1,33 @@
 [
   {
+    "run": "2026-12-15T16:36",
+    "reference": "ST0551",
+    "name": "Early Years Lead Practitioner",
+    "text": "Now in revision: new version starts 17 Jun 2027 (Occupational standards and assessment plan revised)",
+    "effective": "17/06/2027"
+  },
+  {
+    "run": "2026-12-15T16:36",
+    "reference": "ST0551",
+    "name": "Early Years Lead Practitioner",
+    "text": "Version 1.1: last start date set to 16 Jun 2027",
+    "effective": "16/06/2027"
+  },
+  {
+    "run": "2026-12-15T16:36",
+    "reference": "ST0270",
+    "name": "Roofer",
+    "text": "Now in revision: new version not yet published",
+    "effective": null
+  },
+  {
+    "run": "2026-12-15T16:36",
+    "reference": "ST0070",
+    "name": "Business administration",
+    "text": "Now in revision: new version not yet published",
+    "effective": null
+  },
+  {
     "run": "2026-12-12T14:39",
     "reference": "ST0270",
     "name": "Roofer",

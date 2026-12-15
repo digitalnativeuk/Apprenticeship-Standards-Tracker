@@ -1,8 +1,8 @@
 {
   "url": "https://skillsengland.education.gov.uk/apprenticeships/st0551",
   "title": "Early years lead practitioner",
-  "notice_text": "",
-  "notice_hash": null,
+  "notice_text": "This apprenticeship is in revision\nA revised version of the assessment plan is approved by Skills England under the 2025/2026 apprenticeship assessment reforms and is available for information only. On 17th June 2027, it will replace the current version for new starts, allowing providers and employers to start working with assessment organisations to deliver the assessment. Until then, the current end-point assessment remains in place. Further details of this and other apprenticeships in revision are available in the revisions and adjustments status report .",
+  "notice_hash": "d1073749e8c39e7d220b3757dc66ccdaad660889c5fbabb7fb51be0910106666",
   "version_log": [
     [
       "Version",
@@ -11,10 +11,16 @@
       "Latest start date"
     ],
     [
+      "Revised version awaiting implementation",
+      "Occupational standards and assessment plan revised.",
+      "17/06/2027",
+      "Not set"
+    ],
+    [
       "1.1",
       "Occupational standard, end-point assessment plan and funding band revised.",
       "01/08/2025",
-      "Not set"
+      "16/06/2027"
     ],
     [
       "1.0",
